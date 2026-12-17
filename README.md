@@ -1,18 +1,20 @@
 # 八位指挥官大厅
 
-**红色警戒 3 × 日冕　·　Windows x64　·　v1.0 Beta 3**
+**红色警戒 3 × 日冕　·　Windows x64　·　v1.1**
 
 **作者｜B 站 Threadora　　反馈 QQ 群｜1109747439　　联系 QQ｜3623838139**
 
 选一位指挥官做队友，把部队交给她，自己专心经营基地。也可以坐到她的对面，看看她会怎样攻破你的防线。
 
-[下载 Beta 3 完整试玩包](https://github.com/Threadora-ai/RA3-Commander-Home/releases/download/v1.0-beta.3/RA3-Commander-Home-v1.0-Beta3.zip)　·　[版本说明与校验文件](https://github.com/Threadora-ai/RA3-Commander-Home/releases/tag/v1.0-beta.3)　·　[反馈问题](https://github.com/Threadora-ai/RA3-Commander-Home/issues)
+[下载 v1.1 完整包](https://github.com/Threadora-ai/RA3-Commander-Home/releases/download/v1.1/RA3-Commander-Home-v1.1.zip)　·　[版本说明与校验文件](https://github.com/Threadora-ai/RA3-Commander-Home/releases/tag/v1.1)　·　[反馈问题](https://github.com/Threadora-ai/RA3-Commander-Home/issues)
+
+**如果之前看完动画就卡在主菜单**，请把 v1.1 解压到新文件夹，从新版大厅重新开局。已包含 HF02，无需再打补丁。兼容文件只在独立的对局目录里使用，不覆盖原游戏。
 
 ## 第一次玩，推荐这样开局
 
 1. 准备好 Windows 64 位系统、《红色警戒 3》原版 1.12 和日冕 3.259。试玩包自带运行环境，无需另装 Python。
 2. 退出旧版大厅，将整个压缩包解压到新的短路径，例如 `D:\Games`。不要从压缩包里直接运行，也请保留旧版目录。
-3. 阅读包内《试玩许可》，双击 **启动指挥官大厅.vbs**。若未找到游戏，打开 **安装与维护向导.cmd**，分别选择含 `RA3.exe` 与 `CoronaLauncher.exe` 的文件夹，保存后重新检测。
+3. 阅读包内《试玩许可》，双击 **启动指挥官大厅.vbs**。如果双击没有反应，改用 **启动大厅备用.cmd**。若未找到游戏，打开 **安装与维护向导.cmd**，分别选择含 `RA3.exe` 与 `CoronaLauncher.exe` 的文件夹，保存后重新检测。
 4. 打开自定义房间，在无限岛选择执政官模式。试试神州千雪对阵旭日猫猫，选择次世代 RC1，看看谁能先拿下第二片矿区。
 5. 日冕启动器出现后点击「启动游戏」。再开一局时请回到指挥官大厅重新安排对局。
 
