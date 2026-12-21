@@ -1,5 +1,17 @@
 # 八位指挥官大厅
 
+## 7.9.5 RC1 公开预览版 · Windows x64
+
+**[下载安装程序（326.2 MiB）](https://github.com/Threadora-ai/RA3-Commander-Home/releases/download/v7.9.5-rc.1/RA3-Commander-Home-7.9.5-RC1-Setup.exe)**　·　[更新说明与已知问题](https://github.com/Threadora-ai/RA3-Commander-Home/releases/tag/v7.9.5-rc.1)　·　[核对 SHA-256](https://github.com/Threadora-ai/RA3-Commander-Home/releases/download/v7.9.5-rc.1/SHA256.txt)
+
+感谢大家的反馈。继 v1.2 之后，我们又开放了一次试玩。这次改进了分辨率同步、换边重开、安装检测和神州采矿，加入八位随军副官、自定义地图导入和离线单机视距与 60 帧选项。默认使用 W2 满血，选择「次世代」即可体验 P9-03E93。
+
+请先准备《红色警戒 3》1.12 和日冕 3.259，安装到新目录，可保留 v1.2。安装界面仍标有「内部测试」，安装包未作数字签名。若结算后停在主菜单，请正常退出日冕，从大厅再开一局。
+
+---
+
+## v1.2 稳定版 · 以下保留原发布说明
+
 **红色警戒 3 × 日冕　·　Windows x64　·　v1.2 最终公开版**
 
 **作者｜一一 · B 站 Threadora　　反馈 QQ 群｜1109747439　　联系 QQ｜3623838139**
